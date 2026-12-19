@@ -837,7 +837,7 @@
     <Content Include="Assets\FileTypes\filetype-audio-x-generic-128.png" />
     <Content Include="Native\bin\RetroAudio.dll" Link="RetroAudio.dll" CopyToOutputDirectory="PreserveNewest" />
     <!-- x64 7z.dll for SevenZipSharp RAR/7z extraction support -->
-    <Content Include="Native\bin\7z.dll" Link="7z.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="XFiles\7z.dll" Link="7z.dll" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <PropertyGroup>
     <PreBuildEvent>powershell -ExecutionPolicy Bypass -NoProfile -File "$(SolutionDir)tools\increment-version.ps1" &amp; powershell -ExecutionPolicy Bypass -NoProfile -File "$(SolutionDir)tools\generate-devportal-secrets.ps1"</PreBuildEvent>

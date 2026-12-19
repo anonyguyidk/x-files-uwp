@@ -68,6 +68,8 @@
   <ItemGroup>
     <!-- SharpCompress: zip/7z/rar support. See docs/ARCHIVES.md -->
     <PackageReference Include="SharpCompress" Version="0.34.2" />
+    <!-- SevenZipSharp: 7z extraction support via native 7z.dll. UWP-compatible netstandard2.0 port. -->
+    <PackageReference Include="SevenZipSharp" Version="2021.0.1" />
     <!-- SMBLibrary: SMB2 client for network file browsing. See docs/network-files/ -->
     <PackageReference Include="SMBLibrary" Version="1.5.7.1" />
     <!-- FluentFTP: FTP/FTPS client (M9). netstandard2.0 — UWP-compatible. See docs/network-files/ -->
@@ -823,6 +825,8 @@
     <Content Include="Assets\FileTypes\filetype-audio-x-generic-24.png" />
     <Content Include="Assets\FileTypes\filetype-audio-x-generic-128.png" />
     <Content Include="Native\bin\RetroAudio.dll" Link="RetroAudio.dll" CopyToOutputDirectory="PreserveNewest" />
+    <!-- x64 7z.dll for SevenZipSharp RAR/7z extraction support -->
+    <Content Include="Native\bin\7z.dll" Link="7z.dll" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <PropertyGroup>
     <PreBuildEvent>powershell -ExecutionPolicy Bypass -NoProfile -File "$(SolutionDir)tools\increment-version.ps1" &amp; powershell -ExecutionPolicy Bypass -NoProfile -File "$(SolutionDir)tools\generate-devportal-secrets.ps1"</PreBuildEvent>

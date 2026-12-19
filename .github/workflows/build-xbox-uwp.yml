@@ -55,6 +55,16 @@ jobs:
       - name: Restore NuGet packages
         run: nuget restore XFiles.sln
 
+      - name: Copy 7z.dll to project directory
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "XFiles\XFiles\7z.dll")) {
+            Write-Host "Copying 7z.dll to XFiles\XFiles\" -ForegroundColor Cyan
+            Copy-Item -Path "7z.dll" -Destination "XFiles\XFiles\7z.dll" -Force
+          } else {
+            Write-Host "7z.dll already present" -ForegroundColor Yellow
+          }
+
       - name: Build native RetroAudio.dll
         shell: pwsh
         run: .\XFiles\Native\build-native.ps1

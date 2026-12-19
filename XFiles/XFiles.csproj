@@ -69,7 +69,7 @@
     <!-- SharpCompress: zip/7z/rar support. See docs/ARCHIVES.md -->
     <PackageReference Include="SharpCompress" Version="0.34.2" />
     <!-- SevenZipSharp: 7z extraction support via native 7z.dll. UWP-compatible netstandard2.0 port. -->
-    <PackageReference Include="SevenZipSharp" Version="2021.0.1" />
+    <PackageReference Include="SevenZipSharp" Version="0.64.0" />
     <!-- SMBLibrary: SMB2 client for network file browsing. See docs/network-files/ -->
     <PackageReference Include="SMBLibrary" Version="1.5.7.1" />
     <!-- FluentFTP: FTP/FTPS client (M9). netstandard2.0 — UWP-compatible. See docs/network-files/ -->

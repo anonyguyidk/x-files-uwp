@@ -110,6 +110,13 @@
   </ItemGroup>
   <ItemGroup Condition="Exists('$(MSBuildProgramFiles32)\Microsoft SDKs\UAP\v10.0\ExtensionsSDKs\WindowsMobile$(TargetPlatformVersion)')">
     <SDKReference Include="WindowsMobile, Version=$(TargetPlatformVersion)" />
+    <!-- UWP SDK References -->
+    <SDKReference Include="Windows, Version=$(TargetPlatformVersion)" />
+    <SDKReference Include="Windows.UI.Xaml, Version=$(TargetPlatformVersion)" />
+    <SDKReference Include="Windows.UI.Core, Version=$(TargetPlatformVersion)" />
+    <SDKReference Include="Windows.UI.Xaml.Media, Version=$(TargetPlatformVersion)" />
+    <SDKReference Include="Windows.UI, Version=$(TargetPlatformVersion)" />
+    <SDKReference Include="Windows.System, Version=$(TargetPlatformVersion)" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="App.xaml.cs">
